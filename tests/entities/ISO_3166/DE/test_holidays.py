@@ -1,3 +1,4 @@
+
 #  holidays
 #  --------
 #  A fast, efficient Python library for generating country, province and state
@@ -5,7 +6,7 @@
 #  specific date is a holiday as fast and flexible as possible.
 #
 #  Authors: Vacanza Team and individual contributors (see AUTHORS file)
-#           dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023
+#           dr-prodigy <dr.prodigy@gmail.com> (c) 2017-2023
 #           ryanss <ryanssdev@icloud.com> (c) 2014-2017
 #  Website: https://github.com/vacanza/python-holidays
 #  License: MIT (see LICENSE file)
@@ -97,7 +98,7 @@ class TestDeHolidays(CommonCountryTests, TestCase):
         self.assertHoliday("1990-10-03")
 
     def test_heilige_drei_koenige(self):
-        provinces_that_have = {"BW", "BY", "BYP", "ST"}
+        provinces_that_have = {"BW", "BY", "ST"}
         provinces_that_dont = set(DeHolidays.subdivisions) - provinces_that_have
 
         for province in provinces_that_have:
@@ -272,7 +273,7 @@ class TestDeHolidays(CommonCountryTests, TestCase):
             "2023-06-08",
             "2024-05-30",
         )
-        provinces_that_have = {"BW", "BY", "BYP", "HE", "NW", "RP", "SL"}
+        provinces_that_have = {"BW", "BY", "HE", "NW", "RP", "SL"}
         provinces_that_dont = set(DeHolidays.subdivisions) - provinces_that_have
 
         for province in provinces_that_have:
@@ -320,7 +321,7 @@ class TestDeHolidays(CommonCountryTests, TestCase):
             )
 
     def test_allerheiligen(self):
-        provinces_that_have = {"BW", "BY", "BYP", "NW", "RP", "SL"}
+        provinces_that_have = {"BW", "BY", "NW", "RP", "SL"}
         provinces_that_dont = set(DeHolidays.subdivisions) - provinces_that_have
 
         for province in provinces_that_have:
