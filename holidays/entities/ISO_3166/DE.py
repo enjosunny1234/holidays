@@ -1,3 +1,4 @@
+
 #  holidays
 #  --------
 #  A fast, efficient Python library for generating country, province and state
@@ -5,7 +6,7 @@
 #  specific date is a holiday as fast and flexible as possible.
 #
 #  Authors: Vacanza Team and individual contributors (see AUTHORS file)
-#           dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023
+#           dr-prodigy <dr.prodigy@gmail.com> (c) 2017-2023
 #           ryanss <ryanssdev@icloud.com> (c) 2014-2017
 #  Website: https://github.com/vacanza/python-holidays
 #  License: MIT (see LICENSE file)
@@ -31,8 +32,6 @@ are some weired edge cases:
       municipality is mostly catholic which in term depends on census data.
       Since we don't have this data but most municipalities in Bavaria
       *are* mostly catholic, we count that as holiday for whole Bavaria.
-      We added BYP for the municipality in Bavaria with more protestants.
-      Here this is excluded.
     - There is an "Augsburger Friedensfest" which only exists in the town
       Augsburg. This is excluded for Bavaria.
     - "Gründonnerstag" (Thursday before easter) is not a holiday but pupils
@@ -66,7 +65,6 @@ class DeHolidays(
         "BE",
         "BW",
         "BY",
-        "BYP",
         "HB",
         "HE",
         "HH",
@@ -169,16 +167,6 @@ class DeHolidays(
 
             # Assumption Day.
             self._add_assumption_of_mary_day(tr("Mariä Himmelfahrt"))
-
-        self._add_all_saints_day(tr("Allerheiligen"))
-
-    def _populate_subdiv_byp_public_holidays(self):
-        if self._year <= 1989:
-            return None
-
-        if self._year >= 1991:
-            self._add_epiphany_day(tr("Heilige Drei Könige"))
-            self._add_corpus_christi_day(tr("Fronleichnam"))
 
         self._add_all_saints_day(tr("Allerheiligen"))
 
